@@ -41,3 +41,9 @@
 - [ ] Error handling
 - [ ] Responsive design
 - [ ] Accessibility
+
+### الاختبارات
+- [x] Smoke tests للصفحات الرئيسية (9 tests)
+- [x] Unit tests لخدمة API (16 tests)
+- [ ] Unit tests للمكونات
+- [ ] Integration tests
